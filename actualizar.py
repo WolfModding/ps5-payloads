@@ -91,8 +91,9 @@ def main():
             a = elegir(rel["assets"], f)
             nombre_arch = f"{f['id']}_{version_segura(rel['tag_name'])}"
             ya = next((n for n in subidos if Path(n).stem == nombre_arch), None)
-            if ya and previo.get(f["id"], {}).get("filename") == ya:
-                p = previo[f["id"]]  # misma versión: no se descarga otra vez
+            ant = previo.get(f["id"], {})
+            if ya and ant.get("filename") == ya and ant.get("asset_updated") == a["updated_at"]:
+                p = ant  # mismo archivo que la última vez: no se descarga otra vez
             else:
                 datos, ext = binario(descargar(a["browser_download_url"]), a["name"])
                 arch = nombre_arch + ext
@@ -109,7 +110,7 @@ def main():
                 "last_update": rel["published_at"][:10], "category": f["categoria"], "checksum": p["checksum"],
                 "author": dueno, "source": f"https://github.com/{f['repo']}",
                 "details_url": f"https://raw.githubusercontent.com/{f['repo']}/HEAD/README.md",
-                "icon_key": f["id"], **({"video": f["video"]} if f.get("video") else {})})
+                "icon_key": f["id"], "asset_updated": a["updated_at"], **({"video": f["video"]} if f.get("video") else {})})
         except Exception as e:  # si falla una fuente se queda la versión anterior
             errores.append(f"{f['id']}: {e}")
             if f["id"] in previo:

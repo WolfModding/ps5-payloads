@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS5 Payloads · WolF MoDDinG</title>
+<meta name="description" content="Fuente de payloads para PS5 Payload Manager: siempre actualizados, comprobados y en español. Por WolF MoDDinG.">
+<meta property="og:title" content="PS5 Payloads · WolF MoDDinG">
+<meta property="og:description" content="Todos los payloads de PS5 en un sitio, siempre en su última versión. Añádelos al Payload Manager con un clic.">
+<meta property="og:image" content="img/wolf.jpg">
+<link rel="icon" href="img/favicon.png">
+<style>
+  :root {
+    --fondo: #07090d; --panel: #0e131a; --panel2: #141b24; --borde: #1f2a36;
+    --verde: #39ff14; --verde2: #18c23a; --texto: #e8eef5; --suave: #8b98a8; --morado: #6d4aff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: radial-gradient(900px 500px at 15% -10%, #6d4aff33, transparent 60%),
+                radial-gradient(800px 500px at 100% 0%, #39ff1422, transparent 60%); }
+  a { color: var(--verde); text-decoration: none; }
+  .envolver { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+  header { padding: 42px 0 18px; text-align: center; }
+  header img.banner { width: min(620px, 92%); filter: drop-shadow(0 0 24px #39ff1440); }
+  h1 { margin: 18px 0 6px; font-size: clamp(28px, 4.4vw, 46px); letter-spacing: -.5px; }
+  h1 span { color: var(--verde); text-shadow: 0 0 18px #39ff1466; }
+  .sub { color: var(--suave); margin: 0 auto; max-width: 640px; }
+  .datos { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+  .dato { background: var(--panel); border: 1px solid var(--borde); border-radius: 999px; padding: 6px 14px; font-size: 14px; color: var(--suave); }
+  .dato b { color: var(--texto); }
+
+  .fuente { margin: 30px auto 0; background: linear-gradient(135deg, #0f1a12, #10141c); border: 1px solid #2a5a2a;
+    border-radius: 18px; padding: 22px; box-shadow: 0 0 40px #39ff1414; }
+  .fuente h2 { margin: 0 0 10px; font-size: 20px; }
+  .url { display: flex; gap: 10px; flex-wrap: wrap; }
+  .url code { flex: 1 1 380px; background: #05070a; border: 1px solid var(--borde); border-radius: 12px; padding: 13px 14px;
+    font: 15px ui-monospace, Consolas, monospace; color: var(--verde); overflow-x: auto; white-space: nowrap; }
+  .boton { display: inline-flex; align-items: center; gap: 8px; border: 0; cursor: pointer; border-radius: 12px; padding: 12px 18px;
+    font: 600 15px system-ui, sans-serif; background: var(--verde); color: #04140a; transition: transform .1s, box-shadow .2s; }
+  .boton:hover { transform: translateY(-1px); box-shadow: 0 0 22px #39ff1466; }
+  .boton:focus-visible, .chip:focus-visible, input:focus-visible { outline: 2px solid var(--verde); outline-offset: 2px; }
+  .pasos { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 18px; counter-reset: paso; }
+  .paso { background: #0a0e13cc; border: 1px solid var(--borde); border-radius: 14px; padding: 14px 14px 14px 52px; position: relative; font-size: 14.5px; color: #c9d4df; }
+  .paso::before { counter-increment: paso; content: counter(paso); position: absolute; left: 14px; top: 13px; width: 26px; height: 26px;
+    border-radius: 50%; background: var(--verde); color: #04140a; font-weight: 800; display: grid; place-items: center; font-size: 14px; }
+
+  .barra { position: sticky; top: 0; z-index: 5; background: #07090de6; backdrop-filter: blur(8px); padding: 14px 0; margin-top: 30px; border-bottom: 1px solid var(--borde); }
+  .barra input { width: 100%; background: var(--panel); border: 1px solid var(--borde); border-radius: 12px; padding: 12px 14px; color: var(--texto); font-size: 15px; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { background: var(--panel); border: 1px solid var(--borde); color: var(--suave); border-radius: 999px; padding: 6px 13px; cursor: pointer; font-size: 14px; }
+  .chip[aria-pressed="true"] { background: var(--verde); color: #04140a; border-color: var(--verde); font-weight: 700; }
+
+  .categoria { margin: 28px 0 12px; font-size: 18px; color: var(--suave); text-transform: uppercase; letter-spacing: 1.5px; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+  .tarjeta { background: linear-gradient(180deg, var(--panel2), var(--panel)); border: 1px solid var(--borde); border-radius: 16px; padding: 16px;
+    display: flex; flex-direction: column; gap: 10px; transition: border-color .2s, transform .15s; }
+  .tarjeta:hover { border-color: #2f6b2f; transform: translateY(-2px); }
+  .cabeza { display: flex; gap: 12px; align-items: center; }
+  .cabeza img { width: 46px; height: 46px; border-radius: 12px; flex: none; }
+  .cabeza h3 { margin: 0; font-size: 17px; }
+  .autor { color: var(--suave); font-size: 13px; }
+  .version { margin-left: auto; background: #39ff1418; color: var(--verde); border: 1px solid #39ff1440; border-radius: 8px; padding: 2px 8px; font: 600 12.5px ui-monospace, monospace; white-space: nowrap; }
+  .desc { color: #c3cdd8; font-size: 14.5px; margin: 0; flex: 1; }
+  .pie { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 13px; color: var(--suave); }
+  .pie .fecha { margin-right: auto; }
+  .enlace { border: 1px solid var(--borde); border-radius: 10px; padding: 6px 10px; color: var(--texto); background: #0a0e13; font-size: 13.5px; }
+  .enlace:hover { border-color: var(--verde); }
+  .enlace.video { border-color: #ff3b3b66; }
+  .enlace.video:hover { border-color: #ff3b3b; }
+  .vacio { text-align: center; color: var(--suave); padding: 40px 0; }
+
+  footer { margin-top: 50px; border-top: 1px solid var(--borde); padding: 30px 0 40px; text-align: center; color: var(--suave); font-size: 14px; }
+  .redes { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+  .redes a { background: var(--panel); border: 1px solid var(--borde); border-radius: 12px; padding: 8px 14px; color: var(--texto); }
+  .redes a:hover { border-color: var(--verde); }
+  .aviso { max-width: 720px; margin: 10px auto 0; font-size: 13px; }
+  .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(80px); background: var(--verde); color: #04140a;
+    font-weight: 700; padding: 10px 18px; border-radius: 12px; transition: transform .25s; }
+  .toast.ver { transform: translateX(-50%) translateY(0); }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="envolver">
+  <img class="banner" src="img/banner.png" alt="WolF MoDDinG">
+  <h1>PS5 Payloads <span>WolF MoDDinG</span></h1>
+  <p class="sub">Todos los payloads de PS5 en un mismo sitio, siempre en su última versión, comprobados y explicados en español. Añade la fuente a tu <b>Payload Manager</b> y olvídate de buscar archivos.</p>
+  <div class="datos">
+    <span class="dato"><b id="n-payloads">–</b> payloads</span>
+    <span class="dato">Actualizado: <b id="actualizado">–</b></span>
+    <span class="dato">Se revisa <b>cada día</b></span>
+  </div>
+</header>
+
+<main class="envolver">
+  <section class="fuente" aria-labelledby="titulo-fuente">
+    <h2 id="titulo-fuente">🐺 Añade la fuente al Payload Manager</h2>
+    <div class="url">
+      <code id="url-fuente">https://wolfmodding.github.io/ps5-payloads/payloads.json</code>
+      <button class="boton" id="copiar" type="button">📋 Copiar enlace</button>
+    </div>
+    <div class="pasos">
+      <div class="paso">Abre el <b>Payload Manager</b> en tu PS5 liberada.</div>
+      <div class="paso">Ve a <b>Settings</b> (engranaje) y activa <b>Multiple Payload Sources</b>.</div>
+      <div class="paso">Entra en <b>Manage Sources</b> y abre la dirección o el QR desde el móvil o el PC.</div>
+      <div class="paso">Pulsa <b>Add Source</b>, pega el enlace de arriba y dale a <b>Add</b>. ¡Listo!</div>
+    </div>
+  </section>
+
+  <div class="barra">
+    <input id="buscar" type="search" placeholder="Buscar payload (FTP, kstuff, juegos, partidas…)" aria-label="Buscar payload">
+    <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+  </div>
+
+  <div id="lista" aria-live="polite"></div>
+</main>
+
+<footer class="envolver">
+  <div class="redes">
+    <a href="https://www.youtube.com/@WolfModding?sub_confirmation=1">▶️ YouTube</a>
+    <a href="https://t.me/+C61zcm7-pHRmZjY0">✈️ Telegram</a>
+    <a href="https://www.tiktok.com/@wolf_modding">🎵 TikTok</a>
+    <a href="https://www.instagram.com/wolf_modding">📸 Instagram</a>
+    <a href="https://x.com/ModdingWolf">✖️ X</a>
+    <a href="https://kick.com/wolf-modding">🟢 Kick</a>
+  </div>
+  <p>Cada payload es obra de su autor: en cada tarjeta tienes su código fuente original. Gracias a toda la escena de PS5 y a <a href="https://github.com/itsPLK/ps5-payload-manager">itsPLK</a> por el Payload Manager.</p>
+  <p class="aviso">Contenido con fines educativos y para consolas de tu propiedad. No apoyamos la piratería. Úsalo bajo tu propia responsabilidad.</p>
+</footer>
+<div class="toast" id="toast" role="status">¡Enlace copiado!</div>
+
+<script>
+const ORDEN = ["Jailbreak y sistema", "Cargadores", "Juegos", "Archivos y partidas", "Red y servidores", "Utilidades", "Monitorización y depuración"];
+let payloads = [], iconos = {}, categoria = "Todos";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const fecha = f => f ? f.split("-").reverse().join("/") : "";
+const sinTildes = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+function tarjeta(p) {
+  const icono = iconos[p.icon_key] || "img/favicon.png";
+  return `<article class="tarjeta">
+    <div class="cabeza"><img src="${esc(icono)}" alt="" loading="lazy">
+      <div><h3>${esc(p.name)}</h3><div class="autor">por ${esc(p.author)}</div></div>
+      <span class="version">${esc(p.version)}</span></div>
+    <p class="desc">${esc(p.description)}</p>
+    <div class="pie"><span class="fecha">📅 ${fecha(p.last_update)}</span>
+      ${p.video ? `<a class="enlace video" href="${esc(p.video)}">▶️ Tutorial</a>` : ""}
+      <a class="enlace" href="${esc(p.source)}">💻 Código</a>
+      <a class="enlace" href="${esc(p.url)}">⬇️ Descargar</a></div>
+  </article>`;
+}
+
+function pintar() {
+  const q = sinTildes($("buscar").value.trim());
+  const vis = payloads.filter(p => (categoria === "Todos" || p.category === categoria) &&
+    (!q || sinTildes(`${p.name} ${p.description} ${p.author} ${p.category}`).includes(q)));
+  const cats = ORDEN.filter(c => vis.some(p => p.category === c));
+  $("lista").innerHTML = vis.length ? cats.map(c => `<h2 class="categoria">${esc(c)}</h2><div class="rejilla">` +
+    vis.filter(p => p.category === c).map(tarjeta).join("") + "</div>").join("")
+    : `<p class="vacio">No hay ningún payload con «${esc($("buscar").value)}».</p>`;
+}
+
+function chips() {
+  $("chips").innerHTML = ["Todos", ...ORDEN.filter(c => payloads.some(p => p.category === c))].map(c =>
+    `<button class="chip" type="button" aria-pressed="${c === categoria}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+}
+
+$("chips").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  categoria = b.dataset.c; chips(); pintar();
+});
+$("buscar").addEventListener("input", pintar);
+$("copiar").addEventListener("click", async () => {
+  const url = $("url-fuente").textContent;
+  try { await navigator.clipboard.writeText(url); } catch { const r = document.createRange(); r.selectNode($("url-fuente")); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand("copy"); }
+  $("toast").classList.add("ver"); setTimeout(() => $("toast").classList.remove("ver"), 1800);
+});
+
+$("url-fuente").textContent = new URL("payloads.json", location.href.split(/[?#]/)[0]).href.replace(/^http:\/\/(localhost|127\.0\.0\.1)[^/]*\//, "https://wolfmodding.github.io/ps5-payloads/");
+Promise.all([fetch("payloads.json").then(r => r.json()), fetch("icons.json").then(r => r.json()).catch(() => ({icons: {}}))])
+  .then(([cat, ic]) => {
+    payloads = cat.payloads; iconos = ic.icons || {};
+    $("n-payloads").textContent = payloads.length;
+    $("actualizado").textContent = cat.updated ? fecha(cat.updated.slice(0, 10)) : "–";
+    chips(); pintar();
+  })
+  .catch(() => { $("lista").innerHTML = '<p class="vacio">No se pudo cargar la lista. Recarga la página.</p>'; });
+</script>
+</body>
+</html>

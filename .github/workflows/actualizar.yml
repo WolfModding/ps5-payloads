@@ -1,0 +1,28 @@
+name: Actualizar payloads
+
+on:
+  schedule:
+    - cron: "0 6 * * *"  # cada día a las 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar versiones nuevas
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python actualizar.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "WolF MoDDinG"
+          git config user.email "367896800+WolfModding@users.noreply.github.com"
+          git add payloads.json icons.json
+          git diff --cached --quiet || (git commit -m "Payloads actualizados" && git push)
