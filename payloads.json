@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-12 21:40 UTC",
+  "updated": "2026-12-13 20:58 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -22,18 +22,18 @@
     {
       "id": "onionhen",
       "name": "onionHEN",
-      "filename": "onionhen_v1.0.0-beta6.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/onionhen_v1.0.0-beta6.elf",
+      "filename": "onionhen_v1.0.0-beta7.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/onionhen_v1.0.0-beta7.elf",
       "description": "Habilitador de homebrew y caja de herramientas basado en etaHEN.",
-      "version": "v1.0.0-beta6",
-      "last_update": "2026-12-11",
+      "version": "v1.0.0-beta7",
+      "last_update": "2026-12-13",
       "category": "Jailbreak y sistema",
-      "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
+      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/HEAD/README.md",
       "icon_key": "onionhen",
-      "asset_updated": "2026-12-11T12:51:19Z"
+      "asset_updated": "2026-12-13T12:19:33Z"
     },
     {
       "id": "kstuff-ng",
@@ -184,18 +184,18 @@
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.4.5.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.4.5.elf",
+      "filename": "kraken-mount_v0.5.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.5.0.elf",
       "description": "Montador de juegos minimalista.",
-      "version": "v0.4.5",
-      "last_update": "2026-12-10",
+      "version": "v0.5.0",
+      "last_update": "2026-12-13",
       "category": "Juegos",
-      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
+      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
       "author": "quer3q",
       "source": "https://github.com/quer3q/kraken-mount",
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/HEAD/README.md",
       "icon_key": "kraken-mount",
-      "asset_updated": "2026-12-10T14:05:57Z"
+      "asset_updated": "2026-12-13T11:38:30Z"
     },
     {
       "id": "pkg-manager",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.1.33.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.33.elf",
+      "filename": "ps5upload_v13.1.35.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.35.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v13.1.33",
-      "last_update": "2026-12-12",
+      "version": "v13.1.35",
+      "last_update": "2026-12-13",
       "category": "Red y servidores",
-      "checksum": "b778bf6194233ee8ea2e1d6721023d4ae87ac339824940d7e01338a775f5d87f",
+      "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-12T20:47:23Z"
+      "asset_updated": "2026-12-13T06:50:34Z"
     },
     {
       "id": "ps5-smbd",
