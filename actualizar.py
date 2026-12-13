@@ -62,16 +62,26 @@ def version_segura(tag):
     return re.sub(r"[^0-9A-Za-z._-]", "_", tag)
 
 
-def icono(nombre):
-    """Icono 128x128 con el estilo WolF: fondo oscuro, borde verde e iniciales."""
-    letras = "".join(w[0] for w in re.split(r"[\s_-]+", nombre) if w)[:2].upper() or nombre[:2].upper()
-    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' width='128' height='128'>"
-           f"<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#39ff14'/>"
-           f"<stop offset='1' stop-color='#0a8f2a'/></linearGradient></defs>"
-           f"<rect width='128' height='128' rx='28' fill='url(#g)'/><rect x='6' y='6' width='116' height='116' rx='23' fill='#0d1117'/>"
-           f"<text x='64' y='82' font-family='Arial,sans-serif' font-size='48' font-weight='bold' fill='#39ff14' "
-           f"text-anchor='middle'>{letras}</text></svg>")
-    return "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode()
+OFICIAL = "https://itsplk.github.io/ps5-payloads-mirror/"
+
+
+def iconos_oficiales():
+    """Iconos PNG reales del repositorio oficial del Payload Manager, por id y por nombre."""
+    leer = lambda f: json.loads(urllib.request.urlopen(OFICIAL + f, timeout=60).read())
+    cat, ic = leer("payloads_v2.json")["payloads"], leer("icons.json")["icons"]
+    por = {}
+    for x in cat:
+        if x.get("icon_key") in ic:
+            por[x["id"]] = por[normal(x["name"])] = ic[x["icon_key"]]
+    return por
+
+
+def normal(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+# sin icono oficial: la cara de WolF (PNG; el Payload Manager usa PNG)
+WOLF = "data:image/png;base64," + base64.b64encode((AQUI / "img" / "favicon.png").read_bytes()).decode()
 
 
 def main():
@@ -119,7 +129,12 @@ def main():
                 "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
                 "payloads": salida}
     (AQUI / "payloads.json").write_text(json.dumps(catalogo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    iconos = {"icons": {f["id"]: icono(f["nombre"]) for f in fuentes}}
+    try:
+        oficiales = iconos_oficiales()
+    except Exception as e:  # si el oficial no responde, se quedan los iconos de antes
+        errores.append(f"iconos oficiales: {e}")
+        oficiales = json.loads((AQUI / "icons.json").read_text(encoding="utf-8"))["icons"]
+    iconos = {"icons": {f["id"]: oficiales.get(f["id"]) or oficiales.get(normal(f["nombre"])) or WOLF for f in fuentes}}
     (AQUI / "icons.json").write_text(json.dumps(iconos, indent=1) + "\n", encoding="utf-8")
     usados = {p["filename"] for p in salida}
     for n, i in subidos.items():  # versiones viejas fuera de la release
