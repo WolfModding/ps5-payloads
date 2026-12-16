@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-16 01:57 UTC",
+  "updated": "2026-12-16 16:44 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -38,18 +38,18 @@
     {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.04.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kstuff-ng_v1.04.elf",
+      "filename": "kstuff-ng_v1.05.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kstuff-ng_v1.05.elf",
       "description": "kstuff de nueva generación con soporte FPKG (FW 1.00-13.60).",
-      "version": "v1.04",
-      "last_update": "2026-12-04",
+      "version": "v1.05",
+      "last_update": "2026-12-16",
       "category": "Jailbreak y sistema",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/HEAD/README.md",
       "icon_key": "kstuff-ng",
-      "asset_updated": "2026-12-04T23:22:06Z",
+      "asset_updated": "2026-12-16T07:10:41Z",
       "video": "https://youtu.be/q3FiIBaSm_k"
     },
     {
@@ -552,18 +552,18 @@
     {
       "id": "prefbar",
       "name": "PrefBar",
-      "filename": "prefbar_v0.3.1.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/prefbar_v0.3.1.elf",
+      "filename": "prefbar_v0.4.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/prefbar_v0.4.0.elf",
       "description": "Datos en pantalla: FPS, CPU/GPU, temperaturas, ventilador y memoria.",
-      "version": "v0.3.1",
-      "last_update": "2026-11-24",
+      "version": "v0.4.0",
+      "last_update": "2026-12-16",
       "category": "Monitorización y depuración",
-      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
       "author": "X1NONs",
       "source": "https://github.com/X1NONs/PrefBar",
       "details_url": "https://raw.githubusercontent.com/X1NONs/PrefBar/HEAD/README.md",
       "icon_key": "prefbar",
-      "asset_updated": "2026-11-24T15:00:24Z"
+      "asset_updated": "2026-12-16T09:14:14Z"
     },
     {
       "id": "ps5debug-ng",
