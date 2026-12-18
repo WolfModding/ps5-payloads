@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-17 12:28 UTC",
+  "updated": "2026-12-18 12:02 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -376,18 +376,18 @@
     {
       "id": "garlic-savemgr",
       "name": "Garlic Save Manager",
-      "filename": "garlic-savemgr_v2.0.4.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/garlic-savemgr_v2.0.4.elf",
+      "filename": "garlic-savemgr_v2.0.6.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/garlic-savemgr_v2.0.6.elf",
       "description": "Descifra, cifra y explora partidas guardadas desde el navegador.",
-      "version": "v2.0.4",
-      "last_update": "2026-12-04",
+      "version": "v2.0.6",
+      "last_update": "2026-12-17",
       "category": "Archivos y partidas",
-      "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
+      "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/HEAD/README.md",
       "icon_key": "garlic-savemgr",
-      "asset_updated": "2026-12-04T13:12:31Z"
+      "asset_updated": "2026-12-17T13:39:20Z"
     },
     {
       "id": "ps5save",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.1.39.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.39.elf",
+      "filename": "ps5upload_v13.1.41.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.41.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v13.1.39",
-      "last_update": "2026-12-17",
+      "version": "v13.1.41",
+      "last_update": "2026-12-18",
       "category": "Red y servidores",
-      "checksum": "6579c7f0d39c33751804cc71378ae682ab18b04349ce471f19efd8e524a17b94",
+      "checksum": "e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-17T02:37:29Z"
+      "asset_updated": "2026-12-18T09:29:04Z"
     },
     {
       "id": "ps5-smbd",
