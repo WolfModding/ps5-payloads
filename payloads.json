@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-19 11:33 UTC",
+  "updated": "2026-12-20 11:42 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -184,18 +184,18 @@
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.5.1.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.5.1.elf",
+      "filename": "kraken-mount_v0.6.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.6.0.elf",
       "description": "Montador de juegos minimalista.",
-      "version": "v0.5.1",
-      "last_update": "2026-12-14",
+      "version": "v0.6.0",
+      "last_update": "2026-12-19",
       "category": "Juegos",
-      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+      "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83",
       "author": "quer3q",
       "source": "https://github.com/quer3q/kraken-mount",
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/HEAD/README.md",
       "icon_key": "kraken-mount",
-      "asset_updated": "2026-12-14T15:15:26Z"
+      "asset_updated": "2026-12-19T12:00:26Z"
     },
     {
       "id": "pkg-manager",
@@ -344,18 +344,18 @@
     {
       "id": "bfpilot",
       "name": "BFpilot",
-      "filename": "bfpilot_v0.4.4.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/bfpilot_v0.4.4.elf",
+      "filename": "bfpilot_v0.5.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/bfpilot_v0.5.0.elf",
       "description": "Gestor de archivos ligero desde el navegador.",
-      "version": "v0.4.4",
-      "last_update": "2026-08-11",
+      "version": "v0.5.0",
+      "last_update": "2026-12-19",
       "category": "Archivos y partidas",
-      "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
+      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/BFpilot",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/HEAD/README.md",
       "icon_key": "bfpilot",
-      "asset_updated": "2026-08-11T18:08:09Z"
+      "asset_updated": "2026-12-19T22:53:35Z"
     },
     {
       "id": "disk-space-analyzer",
@@ -376,18 +376,18 @@
     {
       "id": "garlic-savemgr",
       "name": "Garlic Save Manager",
-      "filename": "garlic-savemgr_v2.0.6.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/garlic-savemgr_v2.0.6.elf",
+      "filename": "garlic-savemgr_v2.0.8.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/garlic-savemgr_v2.0.8.elf",
       "description": "Descifra, cifra y explora partidas guardadas desde el navegador.",
-      "version": "v2.0.6",
-      "last_update": "2026-12-17",
+      "version": "v2.0.8",
+      "last_update": "2026-12-19",
       "category": "Archivos y partidas",
-      "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
+      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/HEAD/README.md",
       "icon_key": "garlic-savemgr",
-      "asset_updated": "2026-12-17T13:39:20Z"
+      "asset_updated": "2026-12-19T12:37:35Z"
     },
     {
       "id": "ps5save",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.1.45.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.45.elf",
+      "filename": "ps5upload_v13.1.49.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.49.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v13.1.45",
-      "last_update": "2026-12-19",
+      "version": "v13.1.49",
+      "last_update": "2026-12-20",
       "category": "Red y servidores",
-      "checksum": "4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d",
+      "checksum": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-19T08:23:55Z"
+      "asset_updated": "2026-12-20T10:21:35Z"
     },
     {
       "id": "ps5-smbd",
