@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-20 11:42 UTC",
+  "updated": "2026-12-21 14:22 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.1.49.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.49.elf",
+      "filename": "ps5upload_v13.1.52.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.52.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v13.1.49",
-      "last_update": "2026-12-20",
+      "version": "v13.1.52",
+      "last_update": "2026-12-21",
       "category": "Red y servidores",
-      "checksum": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f",
+      "checksum": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-20T10:21:35Z"
+      "asset_updated": "2026-12-21T07:40:54Z"
     },
     {
       "id": "ps5-smbd",
