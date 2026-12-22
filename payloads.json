@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-21 14:22 UTC",
+  "updated": "2026-12-22 13:33 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -22,18 +22,18 @@
     {
       "id": "onionhen",
       "name": "onionHEN",
-      "filename": "onionhen_v1.0.0-beta9.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/onionhen_v1.0.0-beta9.elf",
+      "filename": "onionhen_v1.0.0-beta10.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/onionhen_v1.0.0-beta10.elf",
       "description": "Habilitador de homebrew y caja de herramientas basado en etaHEN.",
-      "version": "v1.0.0-beta9",
-      "last_update": "2026-12-17",
+      "version": "v1.0.0-beta10",
+      "last_update": "2026-12-21",
       "category": "Jailbreak y sistema",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
+      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/HEAD/README.md",
       "icon_key": "onionhen",
-      "asset_updated": "2026-12-17T05:01:07Z"
+      "asset_updated": "2026-12-21T14:26:09Z"
     },
     {
       "id": "kstuff-ng",
@@ -344,18 +344,18 @@
     {
       "id": "bfpilot",
       "name": "BFpilot",
-      "filename": "bfpilot_v0.5.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/bfpilot_v0.5.0.elf",
+      "filename": "bfpilot_v0.5.1.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/bfpilot_v0.5.1.elf",
       "description": "Gestor de archivos ligero desde el navegador.",
-      "version": "v0.5.0",
-      "last_update": "2026-12-19",
+      "version": "v0.5.1",
+      "last_update": "2026-12-21",
       "category": "Archivos y partidas",
-      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/BFpilot",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/HEAD/README.md",
       "icon_key": "bfpilot",
-      "asset_updated": "2026-12-19T22:53:35Z"
+      "asset_updated": "2026-12-21T20:58:39Z"
     },
     {
       "id": "disk-space-analyzer",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.1.52.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.52.elf",
+      "filename": "ps5upload_v13.1.55.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.55.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v13.1.52",
-      "last_update": "2026-12-21",
+      "version": "v13.1.55",
+      "last_update": "2026-12-22",
       "category": "Red y servidores",
-      "checksum": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f",
+      "checksum": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-21T07:40:54Z"
+      "asset_updated": "2026-12-22T11:43:53Z"
     },
     {
       "id": "ps5-smbd",
