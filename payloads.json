@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-22 13:33 UTC",
+  "updated": "2026-12-23 13:11 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -184,18 +184,18 @@
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.6.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.6.0.elf",
+      "filename": "kraken-mount_v0.6.2.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.6.2.elf",
       "description": "Montador de juegos minimalista.",
-      "version": "v0.6.0",
-      "last_update": "2026-12-19",
+      "version": "v0.6.2",
+      "last_update": "2026-12-23",
       "category": "Juegos",
-      "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83",
+      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
       "author": "quer3q",
       "source": "https://github.com/quer3q/kraken-mount",
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/HEAD/README.md",
       "icon_key": "kraken-mount",
-      "asset_updated": "2026-12-19T12:00:26Z"
+      "asset_updated": "2026-12-23T09:09:59Z"
     },
     {
       "id": "pkg-manager",
@@ -280,18 +280,18 @@
     {
       "id": "ps5-dump-forge",
       "name": "PS5 Dump Forge",
-      "filename": "ps5-dump-forge_v0.7.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5-dump-forge_v0.7.0.elf",
+      "filename": "ps5-dump-forge_v0.7.2.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5-dump-forge_v0.7.2.elf",
       "description": "Herramientas para trabajar con volcados de juegos de PS5.",
-      "version": "v0.7.0",
-      "last_update": "2026-12-19",
+      "version": "v0.7.2",
+      "last_update": "2026-12-23",
       "category": "Juegos",
-      "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
+      "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
       "author": "quer3q",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "details_url": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/HEAD/README.md",
       "icon_key": "ps5-dump-forge",
-      "asset_updated": "2026-12-19T08:03:06Z"
+      "asset_updated": "2026-12-23T10:02:48Z"
     },
     {
       "id": "cheatrunner",
@@ -328,18 +328,18 @@
     {
       "id": "ps5-web-file-manager",
       "name": "Web File Manager",
-      "filename": "ps5-web-file-manager_v1.17.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5-web-file-manager_v1.17.elf",
+      "filename": "ps5-web-file-manager_v1.18.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5-web-file-manager_v1.18.elf",
       "description": "Gestor de archivos de la PS5 desde el navegador.",
-      "version": "v1.17",
-      "last_update": "2026-12-16",
+      "version": "v1.18",
+      "last_update": "2026-12-22",
       "category": "Archivos y partidas",
-      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/HEAD/README.md",
       "icon_key": "ps5-web-file-manager",
-      "asset_updated": "2026-12-16T18:41:14Z"
+      "asset_updated": "2026-12-22T17:25:55Z"
     },
     {
       "id": "bfpilot",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.1.55.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.55.elf",
+      "filename": "ps5upload_v13.1.56.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.56.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v13.1.55",
-      "last_update": "2026-12-22",
+      "version": "v13.1.56",
+      "last_update": "2026-12-23",
       "category": "Red y servidores",
-      "checksum": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc",
+      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-22T11:43:53Z"
+      "asset_updated": "2026-12-23T02:21:50Z"
     },
     {
       "id": "ps5-smbd",
@@ -526,12 +526,12 @@
       "version": "0.4",
       "last_update": "2026-08-04",
       "category": "Red y servidores",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
       "author": "drakmor",
       "source": "https://github.com/drakmor/nanoDNS",
       "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/HEAD/README.md",
       "icon_key": "nanodns",
-      "asset_updated": "2026-09-20T19:46:52Z"
+      "asset_updated": "2026-12-22T16:48:26Z"
     },
     {
       "id": "orbit-play",
@@ -632,18 +632,18 @@
     {
       "id": "welcome-hub",
       "name": "Welcome Hub Activator",
-      "filename": "welcome-hub_v1.2.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/welcome-hub_v1.2.0.elf",
+      "filename": "welcome-hub_v1.3.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/welcome-hub_v1.3.0.elf",
       "description": "Activa el Welcome Hub de la PS5.",
-      "version": "v1.2.0",
-      "last_update": "2026-10-23",
+      "version": "v1.3.0",
+      "last_update": "2026-12-23",
       "category": "Utilidades",
-      "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
+      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
       "author": "ghost1372",
       "source": "https://github.com/ghost1372/WelcomeHubActivator",
       "details_url": "https://raw.githubusercontent.com/ghost1372/WelcomeHubActivator/HEAD/README.md",
       "icon_key": "welcome-hub",
-      "asset_updated": "2026-10-23T20:08:02Z"
+      "asset_updated": "2026-12-23T12:01:03Z"
     },
     {
       "id": "date-time-sync",
