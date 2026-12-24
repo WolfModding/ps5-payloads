@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-23 13:11 UTC",
+  "updated": "2026-12-24 13:19 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -136,18 +136,18 @@
     {
       "id": "pswloader",
       "name": "PSWloader",
-      "filename": "pswloader_v1.3.31.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pswloader_v1.3.31.elf",
+      "filename": "pswloader_v1.4.1.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pswloader_v1.4.1.elf",
       "description": "Arranca un UEFI propio para ejecutar Windows 11 de forma nativa en la PS5.",
-      "version": "v1.3.31",
-      "last_update": "2026-12-07",
+      "version": "v1.4.1",
+      "last_update": "2026-12-24",
       "category": "Cargadores",
-      "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
+      "checksum": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca",
       "author": "mr-Native",
       "source": "https://github.com/mr-Native/PSWloader",
       "details_url": "https://raw.githubusercontent.com/mr-Native/PSWloader/HEAD/README.md",
       "icon_key": "pswloader",
-      "asset_updated": "2026-12-07T03:28:26Z"
+      "asset_updated": "2026-12-24T01:09:44Z"
     },
     {
       "id": "ps5-linux-loader",
@@ -168,18 +168,18 @@
     {
       "id": "shadowmountplus",
       "name": "ShadowMountPlus",
-      "filename": "shadowmountplus_1.7beta12.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/shadowmountplus_1.7beta12.elf",
+      "filename": "shadowmountplus_1.17beta13b.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/shadowmountplus_1.17beta13b.elf",
       "description": "Monta tus juegos automáticamente en segundo plano, sin hacer nada.",
-      "version": "1.7beta12",
-      "last_update": "2026-11-08",
+      "version": "1.17beta13b",
+      "last_update": "2026-12-23",
       "category": "Juegos",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "source": "https://github.com/drakmor/ShadowMountPlus",
       "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/HEAD/README.md",
       "icon_key": "shadowmountplus",
-      "asset_updated": "2026-11-08T20:14:30Z"
+      "asset_updated": "2026-12-23T17:39:51Z"
     },
     {
       "id": "kraken-mount",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v13.1.56.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v13.1.56.elf",
+      "filename": "ps5upload_v14.0.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.0.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v13.1.56",
-      "last_update": "2026-12-23",
+      "version": "v14.0.0",
+      "last_update": "2026-12-24",
       "category": "Red y servidores",
-      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
+      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-23T02:21:50Z"
+      "asset_updated": "2026-12-24T05:54:39Z"
     },
     {
       "id": "ps5-smbd",
