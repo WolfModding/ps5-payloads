@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-24 13:19 UTC",
+  "updated": "2026-12-25 13:09 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -136,18 +136,18 @@
     {
       "id": "pswloader",
       "name": "PSWloader",
-      "filename": "pswloader_v1.4.1.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pswloader_v1.4.1.elf",
+      "filename": "pswloader_v1.4.13.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pswloader_v1.4.13.elf",
       "description": "Arranca un UEFI propio para ejecutar Windows 11 de forma nativa en la PS5.",
-      "version": "v1.4.1",
-      "last_update": "2026-12-24",
+      "version": "v1.4.13",
+      "last_update": "2026-12-25",
       "category": "Cargadores",
-      "checksum": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca",
+      "checksum": "6e3d384c953fafff71cdf75c38e0a8e88e4abebbef40a6a26ec493be83abdc3e",
       "author": "mr-Native",
       "source": "https://github.com/mr-Native/PSWloader",
       "details_url": "https://raw.githubusercontent.com/mr-Native/PSWloader/HEAD/README.md",
       "icon_key": "pswloader",
-      "asset_updated": "2026-12-24T01:09:44Z"
+      "asset_updated": "2026-12-25T10:58:44Z"
     },
     {
       "id": "ps5-linux-loader",
@@ -184,18 +184,18 @@
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.6.2.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.6.2.elf",
+      "filename": "kraken-mount_v0.6.3.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.6.3.elf",
       "description": "Montador de juegos minimalista.",
-      "version": "v0.6.2",
-      "last_update": "2026-12-23",
+      "version": "v0.6.3",
+      "last_update": "2026-12-25",
       "category": "Juegos",
-      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
+      "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
       "author": "quer3q",
       "source": "https://github.com/quer3q/kraken-mount",
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/HEAD/README.md",
       "icon_key": "kraken-mount",
-      "asset_updated": "2026-12-23T09:09:59Z"
+      "asset_updated": "2026-12-25T12:07:33Z"
     },
     {
       "id": "pkg-manager",
@@ -376,18 +376,18 @@
     {
       "id": "garlic-savemgr",
       "name": "Garlic Save Manager",
-      "filename": "garlic-savemgr_v2.0.8.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/garlic-savemgr_v2.0.8.elf",
+      "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/garlic-savemgr_v2.0.8-sdk-src.elf",
       "description": "Descifra, cifra y explora partidas guardadas desde el navegador.",
-      "version": "v2.0.8",
-      "last_update": "2026-12-19",
+      "version": "v2.0.8-sdk-src",
+      "last_update": "2026-12-25",
       "category": "Archivos y partidas",
-      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
+      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/HEAD/README.md",
       "icon_key": "garlic-savemgr",
-      "asset_updated": "2026-12-19T12:37:35Z"
+      "asset_updated": "2026-12-25T02:31:58Z"
     },
     {
       "id": "ps5save",
@@ -424,50 +424,50 @@
     {
       "id": "ftpsrv-drakmor",
       "name": "FTP Server (drakmor)",
-      "filename": "ftpsrv-drakmor_1.16-ng-stable.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ftpsrv-drakmor_1.16-ng-stable.elf",
+      "filename": "ftpsrv-drakmor_1.16.1-ng.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ftpsrv-drakmor_1.16.1-ng.elf",
       "description": "Versión mejorada del servidor FTP, por drakmor.",
-      "version": "1.16-ng-stable",
-      "last_update": "2026-09-20",
+      "version": "1.16.1-ng",
+      "last_update": "2026-12-22",
       "category": "Red y servidores",
-      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
+      "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
       "author": "drakmor",
       "source": "https://github.com/drakmor/ftpsrv",
       "details_url": "https://raw.githubusercontent.com/drakmor/ftpsrv/HEAD/README.md",
       "icon_key": "ftpsrv-drakmor",
-      "asset_updated": "2026-09-20T20:49:26Z"
+      "asset_updated": "2026-12-24T19:30:50Z"
     },
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd_v1.7.1.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/zftpd_v1.7.1.elf",
+      "filename": "zftpd_1.7.2.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/zftpd_1.7.2.elf",
       "description": "Servidor FTP y HTTP muy rápido (zero-copy).",
-      "version": "v1.7.1",
-      "last_update": "2026-11-27",
+      "version": "1.7.2",
+      "last_update": "2026-12-24",
       "category": "Red y servidores",
-      "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
+      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
       "author": "seregonwar",
       "source": "https://github.com/seregonwar/zftpd",
       "details_url": "https://raw.githubusercontent.com/seregonwar/zftpd/HEAD/README.md",
       "icon_key": "zftpd",
-      "asset_updated": "2026-11-27T12:15:24Z"
+      "asset_updated": "2026-12-24T21:05:45Z"
     },
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v14.0.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.0.elf",
+      "filename": "ps5upload_v14.0.3.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.3.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v14.0.0",
-      "last_update": "2026-12-24",
+      "version": "v14.0.3",
+      "last_update": "2026-12-25",
       "category": "Red y servidores",
-      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
+      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-24T05:54:39Z"
+      "asset_updated": "2026-12-25T10:24:21Z"
     },
     {
       "id": "ps5-smbd",
@@ -520,18 +520,18 @@
     {
       "id": "nanodns",
       "name": "nanoDNS",
-      "filename": "nanodns_0.4.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/nanodns_0.4.elf",
+      "filename": "nanodns_0.4a.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/nanodns_0.4a.elf",
       "description": "Servidor DNS local.",
-      "version": "0.4",
-      "last_update": "2026-08-04",
+      "version": "0.4a",
+      "last_update": "2026-12-24",
       "category": "Red y servidores",
-      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
+      "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
       "author": "drakmor",
       "source": "https://github.com/drakmor/nanoDNS",
       "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/HEAD/README.md",
       "icon_key": "nanodns",
-      "asset_updated": "2026-12-22T16:48:26Z"
+      "asset_updated": "2026-12-24T19:27:56Z"
     },
     {
       "id": "orbit-play",
@@ -552,18 +552,18 @@
     {
       "id": "prefbar",
       "name": "PrefBar",
-      "filename": "prefbar_v0.4.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/prefbar_v0.4.0.elf",
+      "filename": "prefbar_v0.4.1.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/prefbar_v0.4.1.elf",
       "description": "Datos en pantalla: FPS, CPU/GPU, temperaturas, ventilador y memoria.",
-      "version": "v0.4.0",
-      "last_update": "2026-12-16",
+      "version": "v0.4.1",
+      "last_update": "2026-12-24",
       "category": "Monitorización y depuración",
-      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
       "author": "X1NONs",
       "source": "https://github.com/X1NONs/PrefBar",
       "details_url": "https://raw.githubusercontent.com/X1NONs/PrefBar/HEAD/README.md",
       "icon_key": "prefbar",
-      "asset_updated": "2026-12-16T09:14:14Z"
+      "asset_updated": "2026-12-24T21:45:49Z"
     },
     {
       "id": "ps5debug-ng",
