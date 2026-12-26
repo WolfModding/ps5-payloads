@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-25 13:09 UTC",
+  "updated": "2026-12-26 12:31 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -136,18 +136,18 @@
     {
       "id": "pswloader",
       "name": "PSWloader",
-      "filename": "pswloader_v1.4.13.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pswloader_v1.4.13.elf",
+      "filename": "pswloader_v1.4.2.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pswloader_v1.4.2.elf",
       "description": "Arranca un UEFI propio para ejecutar Windows 11 de forma nativa en la PS5.",
-      "version": "v1.4.13",
-      "last_update": "2026-12-25",
+      "version": "v1.4.2",
+      "last_update": "2026-12-26",
       "category": "Cargadores",
-      "checksum": "6e3d384c953fafff71cdf75c38e0a8e88e4abebbef40a6a26ec493be83abdc3e",
+      "checksum": "2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6",
       "author": "mr-Native",
       "source": "https://github.com/mr-Native/PSWloader",
       "details_url": "https://raw.githubusercontent.com/mr-Native/PSWloader/HEAD/README.md",
       "icon_key": "pswloader",
-      "asset_updated": "2026-12-25T10:58:44Z"
+      "asset_updated": "2026-12-26T01:30:33Z"
     },
     {
       "id": "ps5-linux-loader",
@@ -440,34 +440,34 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd_1.7.2.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/zftpd_1.7.2.elf",
+      "filename": "zftpd_v1.8.1.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/zftpd_v1.8.1.elf",
       "description": "Servidor FTP y HTTP muy rápido (zero-copy).",
-      "version": "1.7.2",
-      "last_update": "2026-12-24",
+      "version": "v1.8.1",
+      "last_update": "2026-12-26",
       "category": "Red y servidores",
-      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
       "author": "seregonwar",
       "source": "https://github.com/seregonwar/zftpd",
       "details_url": "https://raw.githubusercontent.com/seregonwar/zftpd/HEAD/README.md",
       "icon_key": "zftpd",
-      "asset_updated": "2026-12-24T21:05:45Z"
+      "asset_updated": "2026-12-26T11:22:26Z"
     },
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v14.0.3.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.3.elf",
+      "filename": "ps5upload_v14.0.8.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.8.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v14.0.3",
-      "last_update": "2026-12-25",
+      "version": "v14.0.8",
+      "last_update": "2026-12-26",
       "category": "Red y servidores",
-      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
+      "checksum": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-25T10:24:21Z"
+      "asset_updated": "2026-12-26T09:37:31Z"
     },
     {
       "id": "ps5-smbd",
@@ -552,34 +552,34 @@
     {
       "id": "prefbar",
       "name": "PrefBar",
-      "filename": "prefbar_v0.4.1.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/prefbar_v0.4.1.elf",
+      "filename": "prefbar_v0.4.2.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/prefbar_v0.4.2.elf",
       "description": "Datos en pantalla: FPS, CPU/GPU, temperaturas, ventilador y memoria.",
-      "version": "v0.4.1",
-      "last_update": "2026-12-24",
+      "version": "v0.4.2",
+      "last_update": "2026-12-26",
       "category": "Monitorización y depuración",
-      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
+      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
       "author": "X1NONs",
       "source": "https://github.com/X1NONs/PrefBar",
       "details_url": "https://raw.githubusercontent.com/X1NONs/PrefBar/HEAD/README.md",
       "icon_key": "prefbar",
-      "asset_updated": "2026-12-24T21:45:49Z"
+      "asset_updated": "2026-12-26T11:16:51Z"
     },
     {
       "id": "ps5debug-ng",
       "name": "ps5debug-NG",
-      "filename": "ps5debug-ng_1.3.3.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5debug-ng_1.3.3.elf",
+      "filename": "ps5debug-ng_1.3.4.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5debug-ng_1.3.4.elf",
       "description": "Depurador para PS5 (servidor TCP dentro de SceShellCore).",
-      "version": "1.3.3",
-      "last_update": "2026-11-29",
+      "version": "1.3.4",
+      "last_update": "2026-12-25",
       "category": "Monitorización y depuración",
-      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
+      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
       "author": "Pharaoh2k",
       "source": "https://github.com/Pharaoh2k/ps5debug-NG",
       "details_url": "https://raw.githubusercontent.com/Pharaoh2k/ps5debug-NG/HEAD/README.md",
       "icon_key": "ps5debug-ng",
-      "asset_updated": "2026-11-29T19:50:21Z"
+      "asset_updated": "2026-12-25T14:40:22Z"
     },
     {
       "id": "klogsrv",
@@ -632,18 +632,18 @@
     {
       "id": "welcome-hub",
       "name": "Welcome Hub Activator",
-      "filename": "welcome-hub_v1.3.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/welcome-hub_v1.3.0.elf",
+      "filename": "welcome-hub_v1.4.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/welcome-hub_v1.4.0.elf",
       "description": "Activa el Welcome Hub de la PS5.",
-      "version": "v1.3.0",
-      "last_update": "2026-12-23",
+      "version": "v1.4.0",
+      "last_update": "2026-12-26",
       "category": "Utilidades",
-      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+      "checksum": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
       "author": "ghost1372",
       "source": "https://github.com/ghost1372/WelcomeHubActivator",
       "details_url": "https://raw.githubusercontent.com/ghost1372/WelcomeHubActivator/HEAD/README.md",
       "icon_key": "welcome-hub",
-      "asset_updated": "2026-12-23T12:01:03Z"
+      "asset_updated": "2026-12-26T07:43:58Z"
     },
     {
       "id": "date-time-sync",
