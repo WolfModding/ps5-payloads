@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-26 12:31 UTC",
+  "updated": "2026-12-27 12:44 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -38,18 +38,18 @@
     {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.05.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kstuff-ng_v1.05.elf",
+      "filename": "kstuff-ng_v1.06.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kstuff-ng_v1.06.elf",
       "description": "kstuff de nueva generación con soporte FPKG (FW 1.00-13.60).",
-      "version": "v1.05",
-      "last_update": "2026-12-16",
+      "version": "v1.06",
+      "last_update": "2026-12-26",
       "category": "Jailbreak y sistema",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/HEAD/README.md",
       "icon_key": "kstuff-ng",
-      "asset_updated": "2026-12-16T07:10:41Z",
+      "asset_updated": "2026-12-26T22:23:00Z",
       "video": "https://youtu.be/q3FiIBaSm_k"
     },
     {
@@ -136,18 +136,18 @@
     {
       "id": "pswloader",
       "name": "PSWloader",
-      "filename": "pswloader_v1.4.2.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pswloader_v1.4.2.elf",
+      "filename": "pswloader_v1.4.22.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pswloader_v1.4.22.elf",
       "description": "Arranca un UEFI propio para ejecutar Windows 11 de forma nativa en la PS5.",
-      "version": "v1.4.2",
+      "version": "v1.4.22",
       "last_update": "2026-12-26",
       "category": "Cargadores",
-      "checksum": "2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6",
+      "checksum": "c42aed850f0d9af3c0dfb6fd0c4dd814d8f2018b55a68548a18f6df4301e334f",
       "author": "mr-Native",
       "source": "https://github.com/mr-Native/PSWloader",
       "details_url": "https://raw.githubusercontent.com/mr-Native/PSWloader/HEAD/README.md",
       "icon_key": "pswloader",
-      "asset_updated": "2026-12-26T01:30:33Z"
+      "asset_updated": "2026-12-26T19:55:14Z"
     },
     {
       "id": "ps5-linux-loader",
@@ -296,18 +296,18 @@
     {
       "id": "cheatrunner",
       "name": "CheatRunner",
-      "filename": "cheatrunner_v0.18.1.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/cheatrunner_v0.18.1.elf",
+      "filename": "cheatrunner_v0.18.2.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/cheatrunner_v0.18.2.elf",
       "description": "Trainer de trucos para juegos desde el navegador.",
-      "version": "v0.18.1",
-      "last_update": "2026-11-03",
+      "version": "v0.18.2",
+      "last_update": "2026-12-27",
       "category": "Juegos",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "author": "notmaj0r",
       "source": "https://github.com/notmaj0r/CheatRunner",
       "details_url": "https://raw.githubusercontent.com/notmaj0r/CheatRunner/HEAD/README.md",
       "icon_key": "cheatrunner",
-      "asset_updated": "2026-11-03T20:11:23Z"
+      "asset_updated": "2026-12-27T02:07:26Z"
     },
     {
       "id": "backpork",
@@ -344,18 +344,18 @@
     {
       "id": "bfpilot",
       "name": "BFpilot",
-      "filename": "bfpilot_v0.5.1.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/bfpilot_v0.5.1.elf",
+      "filename": "bfpilot_v0.5.2.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/bfpilot_v0.5.2.elf",
       "description": "Gestor de archivos ligero desde el navegador.",
-      "version": "v0.5.1",
-      "last_update": "2026-12-21",
+      "version": "v0.5.2",
+      "last_update": "2026-12-26",
       "category": "Archivos y partidas",
-      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
+      "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/BFpilot",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/BFpilot/HEAD/README.md",
       "icon_key": "bfpilot",
-      "asset_updated": "2026-12-21T20:58:39Z"
+      "asset_updated": "2026-12-26T16:33:50Z"
     },
     {
       "id": "disk-space-analyzer",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v14.0.8.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.8.elf",
+      "filename": "ps5upload_v14.0.10.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.10.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v14.0.8",
+      "version": "v14.0.10",
       "last_update": "2026-12-26",
       "category": "Red y servidores",
-      "checksum": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d",
+      "checksum": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-26T09:37:31Z"
+      "asset_updated": "2026-12-26T16:31:08Z"
     },
     {
       "id": "ps5-smbd",
