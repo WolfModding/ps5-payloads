@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-28 15:42 UTC",
+  "updated": "2026-12-29 14:37 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -22,18 +22,18 @@
     {
       "id": "onionhen",
       "name": "onionHEN",
-      "filename": "onionhen_v1.0.0-beta10.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/onionhen_v1.0.0-beta10.elf",
+      "filename": "onionhen_v1.1.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/onionhen_v1.1.0.elf",
       "description": "Habilitador de homebrew y caja de herramientas basado en etaHEN.",
-      "version": "v1.0.0-beta10",
-      "last_update": "2026-12-21",
+      "version": "v1.1.0",
+      "last_update": "2026-12-29",
       "category": "Jailbreak y sistema",
-      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/HEAD/README.md",
       "icon_key": "onionhen",
-      "asset_updated": "2026-12-21T14:26:09Z"
+      "asset_updated": "2026-12-29T13:33:56Z"
     },
     {
       "id": "kstuff-ng",
@@ -104,18 +104,18 @@
     {
       "id": "webkit-autoloader",
       "name": "WebKit Autoloader",
-      "filename": "webkit-autoloader_v0.9.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/webkit-autoloader_v0.9.0.elf",
+      "filename": "webkit-autoloader_v0.9.1.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/webkit-autoloader_v0.9.1.elf",
       "description": "Instala el autoloader WebKit en la pantalla de inicio (FW 7.00-13.60).",
-      "version": "v0.9.0",
-      "last_update": "2026-12-07",
+      "version": "v0.9.1",
+      "last_update": "2026-12-29",
       "category": "Cargadores",
-      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+      "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "author": "itsPLK",
       "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
       "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-webkit-autoloader/HEAD/README.md",
       "icon_key": "webkit-autoloader",
-      "asset_updated": "2026-12-07T17:53:07Z"
+      "asset_updated": "2026-12-29T00:12:12Z"
     },
     {
       "id": "elfldr",
@@ -200,18 +200,18 @@
     {
       "id": "pkg-manager",
       "name": "PKG Manager",
-      "filename": "pkg-manager_v1.5.1.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pkg-manager_v1.5.1.elf",
+      "filename": "pkg-manager_v1.5.2.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/pkg-manager_v1.5.2.elf",
       "description": "Explora e instala PKG desde USB, disco o carpetas compartidas (SMB) en la propia PS5.",
-      "version": "v1.5.1",
-      "last_update": "2026-10-10",
+      "version": "v1.5.2",
+      "last_update": "2026-12-28",
       "category": "Juegos",
-      "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
+      "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
       "author": "itsPLK",
       "source": "https://github.com/itsPLK/ps5-pkg-manager",
       "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-pkg-manager/HEAD/README.md",
       "icon_key": "pkg-manager",
-      "asset_updated": "2026-10-10T15:38:09Z"
+      "asset_updated": "2026-12-28T23:31:12Z"
     },
     {
       "id": "ps4mount",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v14.0.14.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.14.elf",
+      "filename": "ps5upload_v14.0.15.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.15.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v14.0.14",
-      "last_update": "2026-12-28",
+      "version": "v14.0.15",
+      "last_update": "2026-12-29",
       "category": "Red y servidores",
-      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
+      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-28T04:38:15Z"
+      "asset_updated": "2026-12-29T04:53:05Z"
     },
     {
       "id": "ps5-smbd",
@@ -648,18 +648,18 @@
     {
       "id": "date-time-sync",
       "name": "Date Time Sync",
-      "filename": "date-time-sync_v1.0.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/date-time-sync_v1.0.0.elf",
+      "filename": "date-time-sync_v1.1.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/date-time-sync_v1.1.0.elf",
       "description": "Pone en hora la fecha y la hora automáticamente con servidores NTP.",
-      "version": "v1.0.0",
-      "last_update": "2026-08-24",
+      "version": "v1.1.0",
+      "last_update": "2026-12-29",
       "category": "Utilidades",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "author": "kerrdec97",
       "source": "https://github.com/kerrdec97/ps5-date-time-sync",
       "details_url": "https://raw.githubusercontent.com/kerrdec97/ps5-date-time-sync/HEAD/README.md",
       "icon_key": "date-time-sync",
-      "asset_updated": "2026-08-24T14:44:15Z"
+      "asset_updated": "2026-12-29T14:22:35Z"
     }
   ]
 }
