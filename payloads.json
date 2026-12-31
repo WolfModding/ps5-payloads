@@ -1,7 +1,7 @@
 {
   "name": "WolF MoDDinG 🐺",
   "icons_url": "icons.json",
-  "updated": "2026-12-30 13:44 UTC",
+  "updated": "2026-12-31 13:57 UTC",
   "payloads": [
     {
       "id": "etahen",
@@ -184,18 +184,18 @@
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.6.4.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.6.4.elf",
+      "filename": "kraken-mount_v0.6.5.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/kraken-mount_v0.6.5.elf",
       "description": "Montador de juegos minimalista.",
-      "version": "v0.6.4",
-      "last_update": "2026-12-27",
+      "version": "v0.6.5",
+      "last_update": "2026-12-30",
       "category": "Juegos",
-      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
+      "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
       "author": "quer3q",
       "source": "https://github.com/quer3q/kraken-mount",
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/HEAD/README.md",
       "icon_key": "kraken-mount",
-      "asset_updated": "2026-12-27T13:34:00Z"
+      "asset_updated": "2026-12-30T18:42:33Z"
     },
     {
       "id": "pkg-manager",
@@ -232,18 +232,18 @@
     {
       "id": "neoenabler",
       "name": "NeoEnabler",
-      "filename": "neoenabler_v0.9.0.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/neoenabler_v0.9.0.elf",
+      "filename": "neoenabler_v0.9.1.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/neoenabler_v0.9.1.elf",
       "description": "Permite parches de resolución mayor en juegos de PS4 sin soporte de PS5 (con ps-patch-system).",
-      "version": "v0.9.0",
-      "last_update": "2026-12-29",
+      "version": "v0.9.1",
+      "last_update": "2026-12-30",
       "category": "Juegos",
-      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "author": "gasb07",
       "source": "https://github.com/gasb07/NeoEnabler",
       "details_url": "https://raw.githubusercontent.com/gasb07/NeoEnabler/HEAD/README.md",
       "icon_key": "neoenabler",
-      "asset_updated": "2026-12-29T19:53:42Z"
+      "asset_updated": "2026-12-30T21:27:08Z"
     },
     {
       "id": "ps-patch-system",
@@ -328,18 +328,18 @@
     {
       "id": "ps5-web-file-manager",
       "name": "Web File Manager",
-      "filename": "ps5-web-file-manager_v1.18.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5-web-file-manager_v1.18.elf",
+      "filename": "ps5-web-file-manager_v1.19.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5-web-file-manager_v1.19.elf",
       "description": "Gestor de archivos de la PS5 desde el navegador.",
-      "version": "v1.18",
-      "last_update": "2026-12-22",
+      "version": "v1.19",
+      "last_update": "2026-12-30",
       "category": "Archivos y partidas",
-      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/HEAD/README.md",
       "icon_key": "ps5-web-file-manager",
-      "asset_updated": "2026-12-22T17:25:55Z"
+      "asset_updated": "2026-12-30T14:53:38Z"
     },
     {
       "id": "bfpilot",
@@ -360,34 +360,34 @@
     {
       "id": "disk-space-analyzer",
       "name": "Disk Space Analyzer",
-      "filename": "disk-space-analyzer_v1.6.2.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/disk-space-analyzer_v1.6.2.elf",
+      "filename": "disk-space-analyzer_v1.7.0.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/disk-space-analyzer_v1.7.0.elf",
       "description": "Mira qué ocupa espacio (carpetas, juegos, archivos) y borra, mueve o exporta.",
-      "version": "v1.6.2",
-      "last_update": "2026-12-04",
+      "version": "v1.7.0",
+      "last_update": "2026-12-30",
       "category": "Archivos y partidas",
-      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
+      "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
       "author": "igorwojda",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "details_url": "https://raw.githubusercontent.com/igorwojda/ps5-disk-space-analyzer/HEAD/README.md",
       "icon_key": "disk-space-analyzer",
-      "asset_updated": "2026-12-04T01:44:32Z"
+      "asset_updated": "2026-12-30T21:14:46Z"
     },
     {
       "id": "garlic-savemgr",
       "name": "Garlic Save Manager",
-      "filename": "garlic-savemgr_v2.0.12.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/garlic-savemgr_v2.0.12.elf",
+      "filename": "garlic-savemgr_v2.0.16.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/garlic-savemgr_v2.0.16.elf",
       "description": "Descifra, cifra y explora partidas guardadas desde el navegador.",
-      "version": "v2.0.12",
-      "last_update": "2026-12-28",
+      "version": "v2.0.16",
+      "last_update": "2026-12-30",
       "category": "Archivos y partidas",
-      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
+      "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/HEAD/README.md",
       "icon_key": "garlic-savemgr",
-      "asset_updated": "2026-12-28T02:39:02Z"
+      "asset_updated": "2026-12-30T23:37:28Z"
     },
     {
       "id": "ps5save",
@@ -456,18 +456,18 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload",
-      "filename": "ps5upload_v14.0.19.elf",
-      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.19.elf",
+      "filename": "ps5upload_v14.0.21.elf",
+      "url": "https://github.com/WolfModding/ps5-payloads/releases/download/payloads/ps5upload_v14.0.21.elf",
       "description": "Pasa archivos del ordenador a la PS5 rápido y sin fallos (necesita su app de PC).",
-      "version": "v14.0.19",
-      "last_update": "2026-12-30",
+      "version": "v14.0.21",
+      "last_update": "2026-12-31",
       "category": "Red y servidores",
-      "checksum": "154a8affe006526d4b8ecfbfee31b4ab8e5030c3c8257ba7a1cf07b70de99fd7",
+      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md",
       "icon_key": "ps5upload",
-      "asset_updated": "2026-12-30T07:57:04Z"
+      "asset_updated": "2026-12-31T04:08:24Z"
     },
     {
       "id": "ps5-smbd",
